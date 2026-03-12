@@ -21,7 +21,7 @@
     color: #000000;
   }
 
-  /* Navigation table styles */
+  /* How you move through the site. The site also moves. */
   .nav-table {
     background-color: #000080;
     width: 100%;
@@ -113,7 +113,7 @@
     border-radius: 0 0 5px 5px;
   }
 
-  /* Add to Cart button */
+  /* The button that adds things. Or removes them. One of those. */
   .add-to-cart-btn {
     background-color: #ff6600;
     color: #ffffff;
@@ -132,7 +132,7 @@
     border-style: inset;
   }
 
-  /* Buy Now button */
+  /* The shy button. */
   .buy-now-btn {
     background-color: #ff0000;
     color: #ffff00;
@@ -261,7 +261,7 @@
     border-style: inset;
   }
 
-  /* Checkout form */
+  /* The form. It collects information. The information goes somewhere. */
   .checkout-field {
     font-family: "Times New Roman", serif;
     font-size: 13px;
@@ -294,7 +294,7 @@
     font-weight: bold;
   }
 
-  /* Cart area */
+  /* The cart. What is in it fluctuates. */
   .cart-area {
     background: #ffffcc;
     border: 2px inset #808080;
@@ -304,11 +304,11 @@
     font-size: 13px;
   }
 
-  /* Section visibility */
+  /* Which parts of the page are visible. For now. */
   .page-section { display: none; }
   .page-section.active { display: block; }
 
-  /* Falling elements animation */
+  /* Sometimes things fall. The web has gravity now. */
   @keyframes fallOntoMarquee {
     0% { transform: translateY(0px) rotate(0deg); }
     30% { transform: translateY(40px) rotate(15deg); }
@@ -431,7 +431,7 @@
     margin-top: 5px;
   }
 
-  /* The second marquee, hidden until act 2 */
+  /* The second marquee. We are not sure where it came from. */
   #marquee2-container {
     display: none;
     position: relative;
@@ -456,7 +456,7 @@
     padding: 2px;
   }
 
-  /* Victory overlay */
+  /* This overlay is for a special occasion. */
   #victory-overlay {
     display: none;
     position: fixed;
@@ -507,7 +507,7 @@
     animation: fontFlash 7s infinite;
   }
 
-  /* Secure shopping banner */
+  /* Security. We take it seriously. We take it. */
   .secure-banner {
     background: #003300;
     color: #00ff00;
@@ -554,21 +554,21 @@
   </tr>
 </table>
 
-<!-- Primary marquee -->
+<!-- The marquee. It has been scrolling since 1997. It will not stop. -->
 <div style="background:#ff0000; overflow:hidden;">
   <marquee id="marquee1" behavior="scroll" direction="left" scrollamount="3" style="color:#ffff00; font-family:'Comic Sans MS',cursive; font-size:14px; font-weight:bold; padding:4px 0;">
     🌟 WELCOME TO GLOB™ ONLINE SHOPPE 🌟 &nbsp;&nbsp;&nbsp; BUY MORE GLOB™ TODAY &nbsp;&nbsp;&nbsp; FREE SHIPPING ON ORDERS OVER $847 &nbsp;&nbsp;&nbsp; <span class="blink-me">LIMITED TIME OFFER</span> &nbsp;&nbsp;&nbsp; GLOB™ ABSORBS UP TO 40% OF ITS WEIGHT IN MOISTURE &nbsp;&nbsp;&nbsp; THAT IS A LOT OF MOISTURE &nbsp;&nbsp;&nbsp; 🌟 CLICK HERE TO NOT WIN A PRIZE 🌟 &nbsp;&nbsp;&nbsp;
   </marquee>
 </div>
 
-<!-- Second marquee container (appears in Act 2) -->
+<!-- Another marquee. We did not put this here. -->
 <div id="marquee2-container">
   <marquee id="marquee2" behavior="scroll" direction="right" scrollamount="5" style="color:#ffff00; font-family:Courier,monospace; font-size:13px; padding:4px 0;">
     &nbsp;&nbsp;&nbsp; do not add to cart &nbsp;&nbsp;&nbsp; the cart is not ready &nbsp;&nbsp;&nbsp; we are working on it &nbsp;&nbsp;&nbsp; please stand by &nbsp;&nbsp;&nbsp; EVERYTHING IS FINE &nbsp;&nbsp;&nbsp; do not add to cart &nbsp;&nbsp;&nbsp; the cart is not ready &nbsp;&nbsp;&nbsp;
   </marquee>
 </div>
 
-<!-- Navigation bar -->
+<!-- How you get around. Where you end up is a separate question. -->
 <table id="nav-table" class="nav-table" width="100%" border="0" cellpadding="5" cellspacing="0">
   <tr>
     <td align="center">
@@ -587,7 +587,7 @@
 
 <hr color="#ff0000" size="4" id="hr-top">
 
-<!-- SEARCH BAR -->
+<!-- The search bar. It is very eager. -->
 <table width="100%" border="0" cellpadding="5">
   <tr>
     <td align="right">
@@ -603,10 +603,10 @@
 
 <hr color="#0000ff" size="3" id="hr-mid">
 
-<!-- MAIN CONTENT AREA -->
+<!-- This is where things happen. Some of the things are expected. -->
 <table width="100%" border="0" cellpadding="10" cellspacing="0">
   <tr>
-    <!-- Left sidebar -->
+    <!-- The sidebar. It is watching. -->
     <td width="160" valign="top" bgcolor="#e8e8e8" style="border-right:2px ridge #808080;">
       <font face="Arial Black" size="3" color="#000080"><b>CATEGORIES</b></font>
       <hr color="#808080" size="1">
@@ -645,10 +645,10 @@
       </div>
     </td>
 
-    <!-- Main content -->
+    <!-- The main content. The heart of the page. The page has a heart. -->
     <td valign="top" id="main-content-area">
 
-      <!-- HOME PAGE -->
+      <!-- Home. We are always home now. -->
       <div id="section-home" class="page-section active">
         <!-- Home page content. This section is complete. Dave signed off on it 10/12/97 -->
         <table width="100%" border="0" cellpadding="5">
@@ -735,7 +735,7 @@
 
               <br><br>
 
-              <!-- Cart interaction area -->
+              <!-- The cart. It is a relationship. -->
               <table border="0" cellpadding="5">
                 <tr>
                   <td>
@@ -763,7 +763,7 @@
 
               <br>
 
-              <!-- BUY NOW button - this one moves -->
+              <!-- There is a button here. We have spoken to it. -->
               <div id="buy-now-container" style="position:relative; height:60px;">
                 <button class="buy-now-btn" id="buy-now-btn" style="top:200px; left:50%; transform:translateX(-50%);" onmousemove="fleeBuyNow(event)" onclick="handleBuyNowClick()">
                   ⚡ BUY NOW ⚡
@@ -776,7 +776,7 @@
 
         <hr color="#00aa00" size="2" id="hr-product">
 
-        <!-- Review section -->
+        <!-- Customers have opinions. We keep them here. -->
         <div id="review-section">
           <font face="Arial Black" size="3" color="#000080">CUSTOMER REVIEWS</font>
           <hr color="#c0c0c0" size="1">
@@ -809,7 +809,7 @@
             </tr>
           </table>
           <br>
-          <!-- Write a review area - appears after 90s goal -->
+          <!-- Leave a review. Tell us about yourself. -->
           <div id="write-review-area" style="display:none;">
             <font face="Arial Black" size="3" color="#cc0000">WRITE A REVIEW</font>
             <hr color="#c0c0c0" size="1">
@@ -839,11 +839,11 @@
           </div>
         </div>
 
-      </div><!-- end home section -->
+      </div><!-- home. still home. -->
 
-      <!-- PRODUCTS PAGE -->
+      <!-- Products. There is one. -->
       <div id="section-products" class="page-section">
-        <!-- products section. placeholder for now. redirect to home handled by JS -->
+        <!-- Products are here. They are also at home. It works out. -->
         <font face="Arial Black" size="4" color="#000080">ALL PRODUCTS</font>
         <hr color="#ff0000" size="2">
         <font face="Times New Roman" size="3">
@@ -883,7 +883,7 @@
         </font>
       </div>
 
-      <!-- CART PAGE -->
+      <!-- The cart. What you have chosen. What remains. -->
       <div id="section-cart" class="page-section">
         <!-- cart section. works fine. tested it myself. - Dave -->
         <font face="Arial Black" size="4" color="#000080">YOUR SHOPPING CART</font>
@@ -928,7 +928,7 @@
         </font>
       </div>
 
-      <!-- CHECKOUT PAGE -->
+      <!-- Checkout. The end. There is more after the end. -->
       <div id="section-checkout" class="page-section">
         <!-- checkout page. this is where the magic happens. and by magic I mean commerce. - Dave -->
         <!-- actually I'm not totally sure this works right but it looks fine - Dave -->
@@ -1076,7 +1076,7 @@
         </font>
       </div>
 
-      <!-- GUESTBOOK PAGE -->
+      <!-- The guestbook. Dave checks it every morning. Dave has not been in. -->
       <div id="section-guestbook" class="page-section">
         <!-- Guestbook. Sign your name! Leave a message! We read all of them. - Dave -->
         <font face="Arial Black" size="4" color="#000080">GLOB™ GUESTBOOK</font>
@@ -1141,13 +1141,12 @@
         </table>
       </div>
 
-    </td><!-- end main content cell -->
+    </td><!-- things stop here. for now. -->
   </tr>
 </table>
 
 <hr color="#ff0000" size="4" id="hr-bottom">
 
-<!-- Footer area -->
 <!-- Everything below this line is footer. The footer is stable. Do not touch the footer. - Dave -->
 <table width="100%" border="0" cellpadding="8" bgcolor="#000080">
   <tr>
@@ -1189,7 +1188,7 @@
   </tr>
 </table>
 
-<!-- Victory overlay (hidden until BUY NOW is cornered and clicked) -->
+<!-- This div is for a special occasion. We hope it does not come to that. -->
 <div id="victory-overlay">
   <div style="font-size:48px; margin-bottom:20px;">🎉🎉🎉</div>
   <div>ITEM ADDED</div>
@@ -1215,7 +1214,7 @@
 // Note: This code is perfect. Do not modify.
 // ============================================================
 
-// --- Global State ---
+// --- Things Dave is keeping track of ---
 var elapsedSeconds = 0;
 var cartCount = 0;
 var itemsRemoved = 0;
@@ -1250,7 +1249,7 @@ var ACT_1 = 0;
 var ACT_2 = 30;
 var ACT_3 = 120;
 
-// --- Act state ---
+// --- Where we are. In time. In the site. ---
 var currentAct = 1;
 var addBtnDriftX = 0;
 var addBtnDriftY = 0;
@@ -1288,7 +1287,7 @@ function playTone(freq, duration, type, gain, startTime, dest) {
 }
 
 function playDialupSound() {
-  // Classic 56k modem handshake approximation
+  // The sound of connection. The sound of hope.
   if (!audioCtx) return;
   var t = audioCtx.currentTime;
   var notes = [
@@ -1299,7 +1298,7 @@ function playDialupSound() {
   var offset = 0;
   notes.forEach(function(n) {
     playTone(n[0], n[1], 'sawtooth', 0.08, t + offset);
-    // add some noise
+    // character
     playTone(n[0] * 1.3, n[1] * 0.8, 'square', 0.03, t + offset);
     offset += n[1] * 0.7;
   });
@@ -1358,7 +1357,7 @@ document.querySelectorAll('.blink-me').forEach(function(el) {
   el.classList.add('blink');
 });
 
-// For dynamically added blink elements:
+// Sometimes new things appear and need to blink. That is fine.
 function applyBlink() {
   document.querySelectorAll('.blink-me').forEach(function(el) {
     el.classList.add('blink');
@@ -1376,25 +1375,25 @@ function navigateTo(page) {
   incrementHitCounter();
   currentPage = page;
 
-  // hide all sections
+  // put everything away first
   document.querySelectorAll('.page-section').forEach(function(s) {
     s.classList.remove('active');
   });
 
   var target = document.getElementById('section-' + page);
   if (!target) {
-    // default to home
+    // when lost, go home
     target = document.getElementById('section-home');
     currentPage = 'home';
   }
   target.classList.add('active');
 
-  // Checkout special case: cart always appears empty there
+  // Checkout. The cart is always empty there. This is intentional. Probably.
   if (page === 'checkout') {
     handleCheckoutPageLoad();
   }
 
-  // update URL without reload
+  // change the address. not the destination.
   try {
     history.pushState(null, '', page === 'home' ? '?' : '?page=' + page);
   } catch(e) {}
@@ -1441,7 +1440,7 @@ function updateCartDisplay() {
   document.getElementById('cart-display').textContent = count + (count === 1 ? ' item' : ' items');
   document.getElementById('items-removed-count').textContent = itemsRemoved;
 
-  // Update cart page
+  // tell the cart what happened
   var cartQtyEl = document.getElementById('cart-qty-display');
   if (cartQtyEl) cartQtyEl.textContent = count;
 
@@ -1474,7 +1473,7 @@ function handleAddToCart() {
     feedback.style.color = '#cc0000';
   }
 
-  // Drift the button a bit more each time in Act 2+
+  // the button remembers each attempt
   if (currentAct >= 2) {
     driftAddButton();
   }
@@ -1499,7 +1498,7 @@ function driftAddButton() {
   addBtnDriftX += (Math.random() - 0.3) * 30;
   addBtnDriftY += (Math.random() - 0.3) * 20;
 
-  // Clamp to reasonable range in Act 2, go wild in Act 3
+  // reasonable. then less reasonable.
   var maxDrift = currentAct >= 3 ? 300 : 100;
   addBtnDriftX = Math.max(-maxDrift, Math.min(maxDrift, addBtnDriftX));
   addBtnDriftY = Math.max(-50, Math.min(maxDrift, addBtnDriftY));
@@ -1527,7 +1526,7 @@ function fleeBuyNow(event) {
   var btn = document.getElementById('buy-now-btn');
   if (!btn) return;
 
-  // btn is position: fixed
+  // the button is fixed. its behavior is not.
   var bx = btn.getBoundingClientRect();
   var btnCX = bx.left + bx.width / 2;
   var btnCY = bx.top + bx.height / 2;
@@ -1535,18 +1534,18 @@ function fleeBuyNow(event) {
   var mx = event.clientX;
   var my = event.clientY;
 
-  // Vector from mouse to button center
+  // the geometry of avoidance
   var dx = btnCX - mx;
   var dy = btnCY - my;
   var dist = Math.sqrt(dx*dx + dy*dy);
 
   if (dist < 200) {
     buyNowEscapeCount++;
-    // Flee in opposite direction
+    // away
     var fleeX = buyNowPos.x + (dx / Math.max(dist, 1)) * 150 * (1 + buyNowEscapeCount * 0.1);
     var fleeY = buyNowPos.y + (dy / Math.max(dist, 1)) * 150 * (1 + buyNowEscapeCount * 0.1);
 
-    // Keep in viewport
+    // it can't leave entirely. neither can you.
     var margin = 80;
     fleeX = Math.max(margin, Math.min(window.innerWidth - margin, fleeX));
     fleeY = Math.max(margin, Math.min(window.innerHeight - margin, fleeY));
@@ -1558,7 +1557,7 @@ function fleeBuyNow(event) {
     btn.style.top = fleeY + 'px';
     btn.style.transform = 'none';
 
-    // Check if cornered (close to any edge)
+    // is there nowhere left to go
     var cornered = (fleeX <= margin + 10 || fleeX >= window.innerWidth - margin - 10 ||
                     fleeY <= margin + 10 || fleeY >= window.innerHeight - margin - 10);
     buyNowCornered = cornered;
@@ -1628,7 +1627,7 @@ function handlePacketClick() {
       if (!packetFallen) img.style.animation = 'packetDrift 60s linear forwards';
     }, 900);
   } else {
-    // Third click: falls off page
+    // the third click is the last warning
     img.style.animation = 'flopOff 1.5s ease-in forwards';
     packetFallen = true;
     setTimeout(function() {
@@ -1657,16 +1656,16 @@ document.addEventListener('scroll', function() {
 
   scrollVelocity = timeDelta > 0 ? delta / timeDelta : 0;
 
-  // Fast scroll = more cart damage
+  // speed has consequences
   if (scrollVelocity > 2) {
-    // Very fast scroll: empty cart
+    // everything. gone.
     if (cartCount > 0) {
       playSadTone();
       cartCount = Math.max(0, cartCount - 1);
       updateCartDisplay();
     }
   } else if (delta > 100) {
-    // Moderate scroll: decrement by 1
+    // something fell out
     if (cartCount > 0) {
       cartCount = Math.max(0, cartCount - 1);
       updateCartDisplay();
@@ -1677,7 +1676,7 @@ document.addEventListener('scroll', function() {
   lastScrollTime = now;
 }, { passive: true });
 
-// Also handle wheel event for more sensitivity
+// the wheel knows what you did
 document.addEventListener('wheel', function(e) {
   if (Math.abs(e.deltaY) > 100 && cartCount > 0) {
     cartCount = Math.max(0, cartCount - 1);
@@ -1726,11 +1725,11 @@ function handleQuantityInput(input) {
   var val = parseInt(input.value, 10);
   if (isNaN(val)) val = 1;
 
-  // Round to random nearby number
+  // close enough
   var offset = Math.floor(Math.random() * 4) - 1; // -1 to 2
   var newVal = Math.max(0, val + offset);
 
-  // Delay the change slightly so user sees their input first
+  // let them have a moment
   setTimeout(function() {
     input.value = newVal;
   }, 300);
@@ -1748,7 +1747,7 @@ function scrambleCreditCard(input) {
   for (var i = 0; i < val.length; i++) {
     var c = val[i];
     if (/\d/.test(c)) {
-      // Replace with random different digit
+      // for security reasons
       var orig = parseInt(c, 10);
       var rand;
       do { rand = Math.floor(Math.random() * 10); } while (rand === orig);
@@ -1774,7 +1773,7 @@ function validateExpiry(input) {
   var errEl = document.getElementById('expiry-error');
   if (!errEl) return;
 
-  // Try to parse MM/YY
+  // what did they mean by this date
   var match = val.match(/^(\d{1,2})\/(\d{2})$/);
   if (match) {
     var month = parseInt(match[1], 10);
@@ -1885,7 +1884,7 @@ function dismissGoalPopup(id) {
   if (!popup) return;
   popup.style.animation = 'none';
 
-  // Side effects on dismiss
+  // closing a door opens a window. or breaks something.
   if (id === 'goal1') {
     window.scrollBy(0, 150);
   } else if (id === 'goal2') {
@@ -1898,7 +1897,7 @@ function dismissGoalPopup(id) {
     document.getElementById('write-review-area').style.display = 'block';
     playSadTone();
   } else if (id === 'goal4') {
-    // Cart was emptied
+    // everything is gone now
     cartCount = 0;
     updateCartDisplay();
     playSadTone();
@@ -2112,7 +2111,7 @@ setInterval(function() {
   // --- ACT TRANSITIONS ---
   if (elapsedSeconds === ACT_2 && currentAct < 2) {
     currentAct = 2;
-    // Act 2: Things start going wrong. Visibly.
+    // something has shifted
     startBgHueShift();
     showSecondMarquee();
     escalateMarquee();
@@ -2121,18 +2120,18 @@ setInterval(function() {
 
   if (elapsedSeconds === ACT_3 && currentAct < 3) {
     currentAct = 3;
-    // Act 3: Full chaos. The site is aware.
+    // we are past the point of return
     intensifyBgHueShift();
     escalateMarquee();
     escalateMarquee();
-    // Start drifting add button continuously
+    // the button knows
     setInterval(act3ButtonDrift, 3000);
 
     // Change price to something unsettling
     var priceEl = document.getElementById('price-display');
     if (priceEl) priceEl.textContent = '8.47?';
 
-    // Mutate site title in header
+    // the title has been changing for a while now
     var headerTitle = document.getElementById('site-title-header');
     if (headerTitle) {
       headerTitle.textContent = 'GLOB™ ONLINE SHOPPE (we are aware of the situation)';
@@ -2201,9 +2200,9 @@ setInterval(function() {
     );
   }
 
-  // --- PERIODIC EVENTS ---
+  // --- things that happen. on their own. ---
 
-  // Page title changes
+
   titleTimerTick++;
   var titleChangeInterval = currentAct >= 3 ? 5 : currentAct >= 2 ? 15 : 30;
   if (titleTimerTick >= titleChangeInterval) {
@@ -2211,22 +2210,22 @@ setInterval(function() {
     updatePageTitle();
   }
 
-  // Copyright year changes
+
   if (elapsedSeconds % 17 === 0) {
     updateCopyrightYear();
   }
 
-  // Element falling (Act 2+)
+
   if (currentAct >= 2 && elapsedSeconds % 8 === 0) {
     triggerElementFall();
   }
 
-  // Hit counter random increment
+
   if (elapsedSeconds % 13 === 0) {
     incrementHitCounter();
   }
 
-  // Marquee speed escalation in Act 3
+
   if (currentAct >= 3 && elapsedSeconds % 20 === 0) {
     escalateMarquee();
   }
@@ -2315,7 +2314,7 @@ document.addEventListener('keydown', initAudio, { once: true });
     if (m1) m1.setAttribute('scrollamount', '4'); // just a bit faster
   }, 5000);
 
-  // ADD TO CART button label is slightly off
+  // small. almost nothing.
   setTimeout(function() {
     var btn = document.getElementById('add-to-cart-btn');
     if (btn && currentAct === 1) {
@@ -2323,7 +2322,7 @@ document.addEventListener('keydown', initAudio, { once: true });
     }
   }, 15000);
 
-  // Hit counter starts incrementing randomly
+  // already.
   setTimeout(function() {
     incrementHitCounter();
   }, 8000);
